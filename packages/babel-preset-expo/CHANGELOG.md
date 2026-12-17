@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.4
+
+### Patch Changes
+
+- Fix the env-vars plugin keeping the last transformed file in memory in each Metro transform worker. ([#55558](https://github.com/expo/expo/pull/55558) by [@yhpark](https://github.com/yhpark))
+
 ## 59.0.3
 
 No changes in this release.
